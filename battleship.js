@@ -1,6 +1,8 @@
-let location1 = 3;
-let location2 = 4;
-let location3 = 5;
+let randomLoc = Math.floor(Math.random() * 5)
+let location1 = randomLoc; 
+let location2 = location1 + 1;
+let location3 = location2 + 1;
+//if the three locations are placed consecutively on a 1D 7 grid, the starting position SHOULD be between 0-4 so that the ships can be placed in the next three positions on the grid
 
 let guess;
 let hits = 0;
